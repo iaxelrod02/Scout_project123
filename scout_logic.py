@@ -21,7 +21,7 @@ def create_client():
     # Load .env from the same folder as this file.
     load_dotenv(Path(__file__).resolve().parent / ".env")
 
-    api_key = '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'
+    api_key = os.getenv("OPEN_AI_KEY")
 
     if not api_key:
         raise ValueError(
