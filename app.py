@@ -1,7 +1,7 @@
 import streamlit as st
 from openai import OpenAIError
 from pathlib import Path
-from Scout_step4 import ask_scout, create_chat_history
+from Scout_step5 import ask_scout, create_chat_history
 
 
 st.set_page_config(page_title="Scout", page_icon="💬")
